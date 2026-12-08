@@ -1,17 +1,70 @@
-# 💫 About Me:
-Hey👋 I'm Harshini Jasti<br><br>💻 An aspiring Software Engineer with a keen interest in Artificial Intelligence and building meaningful technology.<br><br>🎓 Currently pursuing B.Tech in Computer Science and Information Technology.<br><br>🚀 I enjoy exploring new technologies, building practical projects, solving problems, and turning ideas into reality.<br><br>🐍 Primarily work with Python,Java and explore web technologies, backend development, and AI-powered applications.<br><br>🌱 Always curious, always learning, and always building something new.<br><br>✨ Believe in learning by building.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harshiniijasti"><img src="https://www.gitskins.com/api/section/hero?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti hero visual" /></a>
+</p>
 
+<p align="center"><b>Harshini Jasti</b> · Frontend or full-stack engineer<br/><sub>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshinijasti) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshinijasti05@gmail.com) 
+<p align="center"><a href="https://github.com/harshiniijasti">GitHub</a></p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=harshiniijasti&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=harshiniijasti&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=harshiniijasti&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti projects visual" />
+</p>
+
+- [RepoDNA](https://github.com/harshiniijasti/RepoDNA) · ★ 1 — A repository intelligence platform that transforms GitHub codebases into clear architectural, techni
+- [InternPilot](https://github.com/harshiniijasti/InternPilot) · ★ 1 — A Python AI-powered Internship recommendation platform with resume analysis, personalized career ins
+- [BookFind](https://github.com/harshiniijasti/BookFind) · ★ 1 — A responsive frontend application focused on delivering a seamless book discovery and reading manage
+- [harshiniijasti](https://github.com/harshiniijasti/harshiniijasti) · ★ 0
+- [ActionGuard](https://github.com/harshiniijasti/ActionGuard) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>5</b> public repositories, <b>3</b> stars, <b>57</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=harshiniijasti&theme=neon" alt="harshiniijasti contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Harshini Jasti · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harshiniijasti">GitSkins</a></sub></p>
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
