@@ -2,9 +2,10 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harshiniijasti"><img src="https://www.gitskins.com/api/section/hero?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti hero visual" /></a>
 </p>
 
-<p align="center"><b>Harshini Jasti</b> · Frontend or full-stack engineer<br/><sub>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
+<p align="center"><b>Harshini Jasti</b> · Full stack engineer<br/><sub>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
 
 <p align="center"><a href="https://github.com/harshiniijasti">GitHub</a></p>
+<p align="center"><a href="https://linkedin.com/harshinijasti">LinkedIn</a></p>
 
 <details open>
 <summary><b>📌 Top projects</b></summary>
@@ -14,11 +15,10 @@
   <img src="https://www.gitskins.com/api/section/projects?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti projects visual" />
 </p>
 
-- [RepoDNA](https://github.com/harshiniijasti/RepoDNA) · ★ 1 — A repository intelligence platform that transforms GitHub codebases into clear architectural, techni
-- [InternPilot](https://github.com/harshiniijasti/InternPilot) · ★ 1 — A Python AI-powered Internship recommendation platform with resume analysis, personalized career ins
-- [BookFind](https://github.com/harshiniijasti/BookFind) · ★ 1 — A responsive frontend application focused on delivering a seamless book discovery and reading manage
-- [harshiniijasti](https://github.com/harshiniijasti/harshiniijasti) · ★ 0
-- [ActionGuard](https://github.com/harshiniijasti/ActionGuard) · ★ 0
+- [RepoDNA](https://github.com/harshiniijasti/RepoDNA) · ★  — A repository intelligence platform that transforms GitHub codebases into clear architectural, techni
+- [InternPilot](https://github.com/harshiniijasti/InternPilot) · ★  — A Python AI-powered Internship recommendation platform with resume analysis, personalized career ins
+- [BookFind](https://github.com/harshiniijasti/BookFind) · ★  — A responsive frontend application focused on delivering a seamless book discovery and reading manage
+- [ActionGuard](https://github.com/harshiniijasti/ActionGuard) · 
 
 </details>
 
@@ -36,7 +36,7 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>5</b> public repositories, <b>3</b> stars, <b>57</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti stats visual" />
