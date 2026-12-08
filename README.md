@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey👋 I'm Harshini Jasti<br><br>💻 An aspiring Software Engineer with a keen interest in Artificial Intelligence and building meaningful technology.<br><br>🎓 Currently pursuing B.Tech in Computer Science and Information Technology.<br><br>🚀 I enjoy exploring new technologies, building practical projects, solving problems, and turning ideas into reality.<br><br>🐍 Primarily work with Python and explore web technologies, backend development, and AI-powered applications.<br><br>🌱 Always curious, always learning, and always building something new.<br><br>✨ Believe in learning by building.
+Hey👋 I'm Harshini Jasti<br><br>💻 An aspiring Software Engineer with a keen interest in Artificial Intelligence and building meaningful technology.<br><br>🎓 Currently pursuing B.Tech in Computer Science and Information Technology.<br><br>🚀 I enjoy exploring new technologies, building practical projects, solving problems, and turning ideas into reality.<br><br>🐍 Primarily work with Python,Java and explore web technologies, backend development, and AI-powered applications.<br><br>🌱 Always curious, always learning, and always building something new.<br><br>✨ Believe in learning by building.
 
 
 ## 🌐 Socials:
