@@ -25,7 +25,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><b>🧰 Stack</b></summary>
 <br/>
 
@@ -35,7 +35,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
@@ -57,8 +57,8 @@
 
 </details>
 
-<details>
-<summary><b>👋 Say hello</b></summary>
+<details open>
+<summary><b>👋 Hey, Look out here</b></summary>
 <br/>
 
 <p align="center">
