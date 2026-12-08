@@ -49,7 +49,7 @@ Passionate about building impactful applications, solving real-world problems, a
 
 </details>
 
-<details>
+<details open>
 <summary><b>🟩 Activity</b></summary>
 <br/>
 
