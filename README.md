@@ -5,7 +5,7 @@
 <p align="center"><b>Harshini Jasti</b> · Full stack engineer<br/><sub>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
 
 <p align="center"><a href="https://github.com/harshiniijasti">GitHub</a></p>
-<p align="center"><a href="https://linkedin.com/harshinijasti">LinkedIn</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/harshinijasti/">LinkedIn</a></p>
 
 <details open>
 <summary><b>📌 Top projects</b></summary>
@@ -65,8 +65,7 @@
 </details>
 
 <p align="center"><sub>Harshini Jasti · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harshiniijasti">GitSkins</a></sub></p>
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=harshiniijasti&limit=5&theme=dark&combine_all_yearly_contributions=true)
@@ -74,4 +73,3 @@
 ---
 [![](https://komarev.com/ghpvc/?username=harshiniijasti&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
