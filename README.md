@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
-<p align="center"><b>Harshini Jasti</b> · Full stack engineer<br/><sub>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
+<p align="center"><b> HI, Iam Harshini Jasti</b> · Aspiring Software Engineer <br/><sub>Full Stack Developer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
 
 <p align="center"><a href="https://github.com/harshiniijasti">GitHub</a></p>
 <p align="center"><a href="https://www.linkedin.com/in/harshinijasti/">LinkedIn</a></p>
