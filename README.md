@@ -22,7 +22,8 @@ Passionate about building impactful applications, solving real-world problems, a
 - [RepoDNA](https://github.com/harshiniijasti/RepoDNA) · ★  — A repository intelligence platform that transforms GitHub codebases into clear architectural, techni
 - [InternPilot](https://github.com/harshiniijasti/InternPilot) · ★  — A Python AI-powered Internship recommendation platform with resume analysis, personalized career ins
 - [BookFind](https://github.com/harshiniijasti/BookFind) · ★  — A responsive frontend application focused on delivering a seamless book discovery and reading manage
-- [ActionGuard](https://github.com/harshiniijasti/ActionGuard) · 
+- [ActionGuard](https://github.com/harshiniijasti/ActionGuard) ·ActionGuard is a security & automation guard in order to monitor ai agents and it's actions 
+**Built with:** Python · GitHub Actions · YAML Security · DevSecOps
 
 </details>
 
