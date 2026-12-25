@@ -10,7 +10,7 @@
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Hyderabad</sub></p>
 <p><a href="https://github.com/harshiniijasti">GitHub</a></p>
-<p><a href="https://linkedin.com/harshinijasti">LinkedIN</a></p>
+<p><a href="https://linkedin.com/harshinijasti">LinkedIn</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/209352407?v=4" width="180" alt="Harshini Jasti GitHub avatar" />
