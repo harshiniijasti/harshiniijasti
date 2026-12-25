@@ -23,9 +23,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer, Frontend, full-stack engineer · Python · Java</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer, Frontend, full-stack developer · Python · Java</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 18 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>68 contributions · 156 active days</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>68 contributions · 755 active days</p></td>
 </tr>
 </table>
 
@@ -36,9 +36,9 @@
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>18</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>68</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+<td width="25%" align="center"><strong>200</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
 
