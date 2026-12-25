@@ -33,14 +33,28 @@
 
 <h2>Proof at a glance</h2>
 
+
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>5</strong><br/><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>18</strong><br/><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>68</strong><br/><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>200</strong><br/><sub>Followers</sub></td>
+<td width="25%" align="center" style="padding:20px 5px;">
+<h2>5</h2>
+<strong>Repositories</strong>
+</td>
+<td width="25%" align="center" style="padding:20px 5px;">
+<h2>18</h2>
+<strong>Stars</strong>
+</td>
+<td width="25%" align="center" style="padding:20px 5px;">
+<h2>68</h2>
+<strong>Contributions</strong>
+</td>
+<td width="25%" align="center" style="padding:20px 5px;">
+<h2>200</h2>
+<strong>Followers</strong>
+</td>
 </tr>
 </table>
+
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=harshiniijasti&show_icons=true&hide=stars&theme=github_dark&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="100%" alt="Harshini's GitHub Stats"/>
