@@ -3,13 +3,14 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · harshiniijasti</sub></p>
+<p><sub> harshiniijasti</sub></p>
 <h1>Harshini Jasti</h1>
 <h2>Full-stack engineer</h2>
 <h3>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</h3>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Hyderabad</sub></p>
 <p><a href="https://github.com/harshiniijasti">GitHub</a></p>
+<p><a href="https://linkedin.com/harshinijasti">LinkedIN</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/209352407?v=4" width="180" alt="Harshini Jasti GitHub avatar" />
