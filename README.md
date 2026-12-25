@@ -1,80 +1,115 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML-FF5722?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+<div align="center">
 
-<p align="center"><b>🦢 Heyy, Iam Harshini Jasti</b> · Aspiring Software Engineer <br/><sub>Full Stack Developer | 
-Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · harshiniijasti</sub></p>
+<h1>Harshini Jasti</h1>
+<h2>Full-stack engineer</h2>
+<h3>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</h3>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Hyderabad</sub></p>
+<p><a href="https://github.com/harshiniijasti">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/209352407?v=4" width="180" alt="Harshini Jasti GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<p align="center"><a href="https://github.com/harshiniijasti">GitHub</a></p>
-<p align="center"><a href="https://www.linkedin.com/in/harshinijasti/">LinkedIn</a></p>
+<h2>What teams can evaluate quickly</h2>
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · TypeScript · C++</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 4 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>68 contributions · 7 active days</p></td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti projects visual" />
-</p>
+<p><sub>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</sub></p>
 
-- [RepoDNA](https://github.com/harshiniijasti/RepoDNA) · ★  — A repository intelligence platform that transforms GitHub codebases into clear architectural, techni
-- [InternPilot](https://github.com/harshiniijasti/InternPilot) · ★  — A Python AI-powered Internship recommendation platform with resume analysis, personalized career ins
-- [BookFind](https://github.com/harshiniijasti/BookFind) · ★  — A responsive frontend application focused on delivering a seamless book discovery and reading manage
-- [ActionGuard](https://github.com/harshiniijasti/ActionGuard) ·ActionGuard is a security & automation guard in order to monitor ai agents and it's actions 
-**Built with:** Python · GitHub Actions · YAML Security · DevSecOps
+<h2>Proof at a glance</h2>
 
-</details>
-
-<details open>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti stack visual" />
-</p>
-
-</details>
-
-<details open>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>68</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti stats visual" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harshiniijasti"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Harshini Jasti GitHub proof metrics" />
+</picture></a>
 </p>
 
-</details>
+<h2>Selected work</h2>
 
-<details open>
-<summary><b>🟩 Activity</b></summary>
-<br/>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&repos=harshiniijasti%2FActionGuard%2Charshiniijasti%2FRepoDNA%2Charshiniijasti%2FInternPilot%2Charshiniijasti%2FBookFind&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&repos=harshiniijasti%2FActionGuard%2Charshiniijasti%2FRepoDNA%2Charshiniijasti%2FInternPilot%2Charshiniijasti%2FBookFind&v=recruiter-projects-1&mode=dark" width="100%" alt="Harshini Jasti selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/harshiniijasti/ActionGuard">ActionGuard</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/harshiniijasti/ActionGuard">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/RepoDNA">RepoDNA</a></h3><p>A repository intelligence platform that transforms GitHub codebases into clear architectural, technical, and development insights.</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/InternPilot">InternPilot</a></h3><p>A Python AI-powered Internship recommendation platform with resume analysis, personalized career insights, intelligent matching, Google authentication</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/BookFind">BookFind</a></h3><p>A responsive frontend application focused on delivering a seamless book discovery and reading management experience.</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=harshiniijasti&theme=neon" alt="harshiniijasti contribution activity" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Harshini Jasti technology stack" />
+</picture>
 </p>
 
-</details>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>97% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>0% of public code</sub></td>
+<td width="20%" align="center"><strong>Mako</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-<details open>
-<summary><b>👋 Hey, Look out here</b></summary>
-<br/>
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=harshiniijasti&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4" alt="harshiniijasti social visual" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=harshiniijasti&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209352407%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Harshini Jasti contribution activity" />
+</picture>
 </p>
 
-</details>
+<hr />
 
-<p align="center"><sub>Harshini Jasti · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harshiniijasti">GitSkins</a></sub></p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/harshiniijasti">GitHub</a></td>
+</tr>
+</table>
 
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=harshiniijasti&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=harshiniijasti&icon=0&color=0)](https://visitcount.itsvg.in)
-
+<p align="center"><sub>Harshini Jasti · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harshiniijasti">GitSkins</a></sub></p>
