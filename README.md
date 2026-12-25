@@ -23,9 +23,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · TypeScript · C++</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 4 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>68 contributions · 7 active days</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer, Frontend, full-stack engineer · Python · Java</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 18 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>68 contributions · 156 active days</p></td>
 </tr>
 </table>
 
@@ -62,7 +62,7 @@
 <td width="42%" valign="top">
 <h3><a href="https://github.com/harshiniijasti/ActionGuard">ActionGuard</a></h3>
 <p>A selected public project.</p>
-<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
+<p><sub>Python · ⭐  · 🍴 0</sub></p>
 <p><a href="https://github.com/harshiniijasti/ActionGuard">Read the repository →</a></p>
 </td>
 </tr>
@@ -71,7 +71,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/RepoDNA">RepoDNA</a></h3><p>A repository intelligence platform that transforms GitHub codebases into clear architectural, technical, and development insights.</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/InternPilot">InternPilot</a></h3><p>A Python AI-powered Internship recommendation platform with resume analysis, personalized career insights, intelligent matching, Google authentication</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/InternPilot">InternPilot</a></h3><p>A Python AI-powered Internship recommendation platform with resume analysis, personalized career insights, intelligent matching, Google authentication</p><p><sub>Python · ⭐ </sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/harshiniijasti/BookFind">BookFind</a></h3><p>A responsive frontend application focused on delivering a seamless book discovery and reading management experience.</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
 </tr>
 </table>
@@ -113,4 +113,3 @@
 </tr>
 </table>
 
-<p align="center"><sub>Harshini Jasti · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harshiniijasti">GitSkins</a></sub></p>
