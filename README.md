@@ -125,3 +125,17 @@
 </tr>
 </table>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshinijasti">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:harshunijasti05@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harshiniijasti&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+
