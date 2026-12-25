@@ -33,7 +33,6 @@
 
 <h2>Proof at a glance</h2>
 
-
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>5</strong><br/><sub>Repositories</sub></td>
@@ -44,7 +43,7 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshiniijasti&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="100%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=harshiniijasti&show_icons=true&hide=stars&theme=github_dark&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="100%" alt="Harshini's GitHub Stats"/>
 </p>
 
 
