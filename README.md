@@ -135,7 +135,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harshiniijasti&label=Profile%20Views&color=8B5CF6&style=for-the-badge&abbreviated=true" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=harshiniijasti&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 
