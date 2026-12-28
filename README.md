@@ -4,13 +4,11 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub> harshiniijasti</sub></p>
-<h1>Harshini Jasti</h1>
-<h2>Full-stack engineer</h2>
-<h3>Aspiring Software Engineer | Passionate about building impactful applications, solving real-world problems, and continuously learning</h3>
-<p><strong>● Building and sharing work in public</strong></p>
+<h1>Hi, I'm Harshini Jasti</h1>
+<h3>Computer Science Information Technology(CSIT) Student at SICET</h3>
+<h3>Full Stack Developer Intern @LEXCI INNOVATIONS | Aspiring Software Engineer | Full Stack Engineer </h3>
+<h4>Passionate about building impactful applications, solving real-world problems, and continuously learning</h4>
 <p><sub>Based in Hyderabad</sub></p>
-<p><a href="https://github.com/harshiniijasti">GitHub</a></p>
-<p><a href="https://linkedin.com/harshinijasti">LinkedIn</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/209352407?v=4" width="180" alt="Harshini Jasti GitHub avatar" />
@@ -25,7 +23,7 @@
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer, Frontend, full-stack developer · Python · Java</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 18 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>68 contributions · 755 active days</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>81 contributions · 755 active days</p></td>
 </tr>
 </table>
 
