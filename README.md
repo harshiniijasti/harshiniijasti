@@ -43,7 +43,7 @@
 <strong>Stars</strong>
 </td>
 <td width="25%" align="center" style="padding:20px 5px;">
-<h2>68</h2>
+<h2>81</h2>
 <strong>Contributions</strong>
 </td>
 <td width="25%" align="center" style="padding:20px 5px;">
