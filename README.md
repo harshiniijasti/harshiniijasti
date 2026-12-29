@@ -23,7 +23,7 @@
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer, Frontend, full-stack developer · Python · Java</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 18 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>85 contributions · 812 active days</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>81 contributions · 812 active days</p></td>
 </tr>
 </table>
 
@@ -43,7 +43,7 @@
 <strong>Stars</strong>
 </td>
 <td width="25%" align="center" style="padding:20px 5px;">
-<h2>85</h2>
+<h2>81</h2>
 <strong>Contributions</strong>
 </td>
 <!-- <td width="25%" align="center" style="padding:20px 5px;">
