@@ -6,7 +6,7 @@
 <p><sub> harshiniijasti</sub></p>
 <h1>Hi, I'm Harshini Jasti</h1>
 <h4>Computer Science Information Technology(CSIT) Student at SICET</h4>
-<h3>Full Stack Developer Intern @LEXCI INNOVATIONS | Aspiring Software Engineer | Full Stack Engineer </h3>
+<h3> Aspiring Software Engineer | Full Stack Engineer </h3>
 <h4>Passionate about building impactful applications, solving real-world problems, and continuously learning</h4>
 <p><sub>Based in Hyderabad</sub></p>
 </td>
